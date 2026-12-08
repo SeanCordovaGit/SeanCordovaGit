@@ -1,10 +1,10 @@
 <div align="center">
-  <img src="./assets/banner.gif" width="100%" alt="Sean Cordova — AI Engineering, Data Science, Development" />
+  <img src="banner.gif" width="100%" alt="Sean Cordova — AI Engineering, Data Science, Development" />
   <br />
   <sub>COMPUTER SCIENCE · UNIVERSITY OF SANTO TOMAS · PHILIPPINES</sub>
 </div>
 
-<img src="./assets/web-divider.svg" width="100%" alt="" />
+<img src="web-divider.svg" width="100%" alt="" />
 
 ## About Me
 
