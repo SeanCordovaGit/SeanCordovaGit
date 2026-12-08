@@ -24,7 +24,7 @@ I'm a Computer Science student specializing in Data Science at the University of
 | Development | React, Next.js, Spring Boot, Node.js |
 | Databases & Tools | PostgreSQL, Supabase, Git, Vercel |
 
-<img src="./assets/web-divider.svg" width="100%" alt="" />
+<img src="web-divider.svg" width="100%" alt="" />
 
 ## Selected Projects
 
@@ -52,7 +52,7 @@ Compared attention-gated and baseline CNNs using patient-level evaluation and Gr
 - DataCamp — AI Engineer for Developers Associate
 - Google — Gemini Certification for University Students
 
-<img src="./assets/web-divider.svg" width="100%" alt="" />
+<img src="web-divider.svg" width="100%" alt="" />
 
 ## GitHub
 
